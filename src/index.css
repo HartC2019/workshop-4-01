@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: whitesmoke;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app {
+  background: black;
+  color: white;
+  margin: 1rem;
+  padding: 2rem;
+}
+
+.header h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+main {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  width: 450px;
+}
+
+.card h2,
+.card-details h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.episode-list {
+  list-style: none;
+}
+
+.episode-item {
+  padding: 1rem;
+  border-bottom: 1px solid #222222;
+  cursor: pointer;
+}
+
+.episode-item:hover {
+  background: #222222;
+}
+
+.episode-item h4 {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.card-details {
+  flex: 1;
+  padding-top: 1rem;
+}
+
+.card-details h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.card-details h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.card-details p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  max-width: 700px;
+}
+
+.card-details button {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1.25rem;
+  cursor: pointer;
+  border: none;
+}
